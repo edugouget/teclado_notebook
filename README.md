@@ -105,3 +105,8 @@ Sem ação: Fn + Esc e as outras teclas F. Fn + qualquer outra tecla digita a pr
 - `BLEManager`: descende de
   [KoStard/ESP32S3-USB-Keyboard-To-BLE](https://github.com/KoStard/ESP32S3-USB-Keyboard-To-BLE),
   quase todo reescrito.
+
+## Licença
+
+[MIT](LICENSE), exceto `lib/ESP32_USB_Host_HID`, que é Apache-2.0. O projeto do
+KoStard, de onde o `BLEManager` descende, não declara licença.
