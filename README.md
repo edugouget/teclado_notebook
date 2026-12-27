@@ -97,6 +97,11 @@ nunca ligar as duas USB-C a computadores ao mesmo tempo).
 Testado em 26/12/2026: digitação por USB e por Bluetooth, e receptor sem fio 2.4G
 (teclado e mouse) em um hub na USB da placa.
 
+No modo cabo, o teclado aceita o protocolo de boot, usado por BIOS e menus de
+inicialização; as teclas de mídia não funcionam nele. Enquanto não for reconhecido
+pela USB, ele tenta de novo a cada 5 s e avisa no monitor. Testado em um Raspberry
+Pi 3B+ em 27/12/2026.
+
 Se o PC não enxergar o teclado no Bluetooth:
 
 - a placa atende um aparelho por vez: veja se o celular não reconectou sozinho;
