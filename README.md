@@ -1,5 +1,7 @@
 # Teclado de notebook em USB e Bluetooth
 
+![Teclado de notebook ABNT2 usado no projeto](docs/teclado.jpg)
+
 - **Placa:** YD-ESP32-23 (ESP32-S3), https://github.com/rtek1000/YD-ESP32-23
 - **Teclado:** ABNT2, 85 teclas, cabo flat de passo 1,0 mm (24 vias, estimado pela foto)
 - **Adaptador:** FPC-30P 1.0MM, usando os furos 1 a 24
@@ -40,6 +42,34 @@ Se o contato preso não soltar, `i` faz os dois programas ignorá-lo.
 O mapa medido em 26/12/2026 está em `mapa.csv`: 8 linhas x 16 colunas. A tecla
 Menos está com defeito, presa no ponto 9-16, e é ignorada. Se for consertada, digite `i` e aperte a tecla pedida: ela entra no mapa sem
 refazer as outras.
+
+#### Mapa Linha x Coluna
+
+Cada tecla liga uma linha (L) a uma coluna (C). Os números são via do cabo / GPIO
+do ESP32-S3; `·` é uma posição sem tecla.
+
+| Coluna (via / GPIO) | L0 | L1 | L2 | L3 | L4 | L5 | L6 | L7 |
+|---|---|---|---|---|---|---|---|---|
+| **Via / GPIO** | **1 / 4** | **2 / 5** | **3 / 6** | **5 / 15** | **6 / 16** | **8 / 18** | **9 / 8** | **12 / 11** |
+| **C0** (4 / 7) | Shift esq. | · | Shift dir. | · | · | · | · | · |
+| **C1** (7 / 17) | Tab | · | Z | A | 1 | Q | ' " | Esc |
+| **C2** (10 / 9) | Y | N | M | J | 7 | U | 6 | H |
+| **C3** (11 / 10) | F3 | · | C | D | 3 | E | F2 | F4 |
+| **C4** (13 / 12) | CapsLock | · | X | S | 2 | W | F1 | Barra invertida |
+| **C5** (14 / 13) | T | B | V | F | 4 | R | 5 | G |
+| **C6** (15 / 14) | F7 | · | . > | L | 9 | O | F8 | · |
+| **C7** (16 / 1) | Acento agudo | ; : | ] } | Ç | 0 | P | *Menos* | Til |
+| **C8** (17 / 2) | [ { | · | , < | K | 8 | I | = + | F6 |
+| **C9** (18 / 42) | · | · | / ? | · | · | · | Ctrl | · |
+| **C10** (19 / 41) | · | AltGr | · | · | PrtSc | · | · | Alt |
+| **C11** (20 / 40) | · | → | · | · | F12 | · | · | · |
+| **C12** (21 / 39) | · | ← | Delete | Fn | PgDn | · | Home | ↑ |
+| **C13** (22 / 38) | · | ↓ | · | · | F11 | · | · | · |
+| **C14** (23 / 47) | Backspace | Espaço | Enter | · | F10 | · | F9 | F5 |
+| **C15** (24 / 21) | · | · | · | Menu | PgUp | Windows | End | · |
+
+A tecla *Menos* não está no `mapa.csv`: a posição dela (L6 x C7) foi deduzida pelo
+contato preso.
 
 ### 2 e 3. Teclado com dois modos (`src/teclado`)
 
