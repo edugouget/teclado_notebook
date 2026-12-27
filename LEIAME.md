@@ -78,7 +78,7 @@ janela Configurações > Bluetooth do GNOME. Ela mantém o PC em busca contínua
 adaptador Intel derruba a conexão. Medido em 26/12/2026: com a janela aberta, caía
 sempre; fechada, não caiu. `bluetoothctl show | grep Discovering` deve dar "no".
 
-O USB host e o BLE vieram de `~/Documentos/ESP32-S3_Writerdeck` (cópia adaptada).
+O USB host e o BLE foram adaptados do projeto ESP32-S3 Writerdeck, do mesmo autor.
 
 | Fn + | Ação |
 |---|---|
@@ -96,3 +96,12 @@ Sem ação: Fn + Esc e as outras teclas F. Fn + qualquer outra tecla digita a pr
 ## Testes da lógica (no PC)
 
 `g++ -std=c++17 -Wall -Iinclude testes/teste.cpp -o /tmp/t && /tmp/t`
+
+## Créditos
+
+- `lib/ESP32_USB_Host_HID`: cópia alterada de
+  [esp32beans/ESP32_USB_Host_HID](https://github.com/esp32beans/ESP32_USB_Host_HID),
+  Apache-2.0 (ver `LICENSE` e `PATCHES.md` na pasta).
+- `BLEManager`: descende de
+  [KoStard/ESP32S3-USB-Keyboard-To-BLE](https://github.com/KoStard/ESP32S3-USB-Keyboard-To-BLE),
+  quase todo reescrito.
